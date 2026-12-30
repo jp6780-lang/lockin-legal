@@ -17,17 +17,17 @@
 <body>
 
 <h1>LockIn Privacy Policy</h1>
-<p class="updated">Last updated: December 27, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 
 <h2>Overview</h2>
 <p>LockIn is a local-first study app that helps users organize their own documents and create notes, highlights, flashcards, multiple-choice questions, study guides, and practice tests. It also lets users study with friends and groups they invite, and share study packs in an optional public library.</p>
-<p>LockIn does not include official source documents, department materials, copyrighted manuals, or paid exam-prep content. Users choose what they upload and are responsible for using documents they have permission to use.</p>
+<p>LockIn does not include official source documents, department materials, or copyrighted manuals. It comes with a little sample material, and offers optional practice scenario packs to buy. Users choose what they upload and are responsible for using documents they have permission to use.</p>
 
 <h2>What The Developer Can See</h2>
 <p>Most of what LockIn stores never reaches the developer. It stays on your device, or in your own iCloud account, or in the iCloud accounts of the people you share with. The one exception is the optional built-in AI feature, described under Built-In AI Features below.</p>
-<p>Apart from built-in AI, the developer can see only what is stored in LockIn's public iCloud database:</p>
+<p>Apart from built-in AI, the only LockIn data the developer can read is what is stored in LockIn's public iCloud database:</p>
 <ul>
-  <li><strong>Public library packs.</strong> If you publish a study pack, its contents, the name you put on it, any department or source details you add, and the date are stored publicly and can be seen by everyone using LockIn, including the developer. Apple's iCloud records which iCloud account published it.</li>
+  <li><strong>Public library packs.</strong> If you publish a study pack, its contents (including the document names, page references, and category names on its cards), your LockIn display name, any department or source details you add, and the date are stored publicly and can be seen by everyone using LockIn, including the developer. Treat a published pack as public. Apple's iCloud records which iCloud account published it.</li>
   <li><strong>Reports.</strong> If you report a message, a person, or a pack, the report includes the reason you chose, anything you write, an excerpt of what you reported (for example the message, or the last 20 messages from that person), and the reported person's name and LockIn member ID. The report does not include your name, but Apple's iCloud records which account submitted it.</li>
   <li><strong>Sharing restrictions.</strong> If an account breaks the sharing rules, the developer may record that account's member ID so LockIn turns off sharing for it.</li>
 </ul>
@@ -38,64 +38,67 @@
   <li>Uploaded PDFs and converted local PDFs (including scanned documents)</li>
   <li>PDF highlights and markup</li>
   <li>Notes and study guide notes</li>
-  <li>Flashcards, questions, highlights, and other saved study items</li>
+  <li>Flashcards, questions, highlights, practice scenarios, and other saved study items</li>
   <li>Categories, projects, source links, and study settings</li>
   <li>Practice test results, progress, badges, timer settings, and study history</li>
-  <li>Your display name, and optional profile details you choose to enter</li>
-  <li>Friends, groups, messages, and items shared with you</li>
+  <li>Your display name, any profile photo you add, and optional profile details you choose to enter</li>
+  <li>Friends, groups, messages, items shared with you, and the people you have blocked</li>
   <li>Practice exam videos and reading recordings you make</li>
   <li>Optional backups and exported study packs you create</li>
 </ul>
+<p>If you add a LockIn widget, a copy of some flashcards and questions, with their answers and document names, is kept on your device for it to show. Anyone who can see your Home Screen can read what the widget shows. The widget sends nothing anywhere itself; answers you give on it are saved and synced like answers given in the app.</p>
 
 <h2>Account And iCloud Sync</h2>
-<p>Sign in with Apple may be used for identity on your device. LockIn does not create a developer-hosted account, except that using built-in AI stores an account identifier with LockIn's AI service.</p>
-<p>If you turn on iCloud sync, LockIn keeps your private study data in your own iCloud account so it matches across your Apple devices. That includes projects, categories, test dates, badges, study packs, flashcards, questions, highlights, study history, uploaded PDFs, PDF markup, notes, reports, weak areas, confidence tracking, topic presets, reading position, and settings. This data is stored in your private iCloud database. The developer cannot read it.</p>
+<p>Sign in with Apple is optional; built-in AI needs it. LockIn saves the name and email Apple provides with your settings. When you sign in, Apple's proof of sign-in, which can include your email address, is sent to LockIn's AI service to set up a secure session. The service does not keep your name or email. LockIn does not create a developer-hosted account, except that LockIn's AI service can store an account identifier once you have signed in.</p>
+<p>iCloud sync is on unless you turn it off in Profile, under Account &amp; Sharing. When your device is signed in to iCloud, LockIn keeps your private study data in your own iCloud account so it matches across your Apple devices. That includes projects, categories, test dates, badges, study packs, flashcards, questions, highlights, study history, practice test history, Roadmap, practice scenarios and practice exam results (not the videos), uploaded PDFs, PDF markup, notes, weak areas, confidence tracking, topic presets, reading position, the people you have blocked, and settings. Voice recordings are included only if you turn on Sync Voice Recordings. You can keep your PDFs out of it with Do Not Auto-Sync Source PDFs. Friends and groups need iCloud sync on. This data is stored in your private iCloud database. The developer cannot read it.</p>
 
 <h2>Friends And Groups</h2>
 <p>Friends and groups are optional. You agree to LockIn's sharing rules before using them.</p>
 <ul>
-  <li><strong>How you connect.</strong> You connect by sending someone an invite link yourself. LockIn does not look people up by email address or phone number.</li>
-  <li><strong>What's shared.</strong> Messages, study packs, notes, PDFs, group tests, and test results that you send go to the friend or group you send them to. So does your LockIn display name.</li>
-  <li><strong>Where it's stored.</strong> Everything in a friendship or group is kept in the iCloud account of the person who created the invite or group. It is shared through Apple's iCloud sharing with everyone who has joined, and each member's device keeps its own copy. The developer cannot read these threads.</li>
-  <li><strong>Your name.</strong> Members of a friendship or group see the display name you set in LockIn. Apple's iCloud sharing may also show the name on your Apple ID to people who share with you.</li>
-  <li><strong>Invite links.</strong> A group invite link works for anyone who has it, so only send it to people you want in the group. A friend invite link is meant for one person, and LockIn removes anyone else who opens it.</li>
-  <li><strong>Removing and leaving.</strong> Removing a friend, leaving a group, or being removed from a group stops anything new being shared. Anything the other people already received stays on their devices.</li>
-  <li><strong>Notifications.</strong> LockIn uses Apple's push notifications to let your device know when something new arrives in a friend or group thread.</li>
+  <li><strong>How you connect.</strong> You connect by inviting someone yourself through Apple's sharing sheet. LockIn does not read your contacts or search for people.</li>
+  <li><strong>What's shared.</strong> Messages, study packs, cards and questions, notes, PDFs, quizzes and group tests, practice scenarios with their photos and PDFs, practice exam recordings (with your notes and markup on that attempt), and feedback that you send go to the friend or group you send them to. So does your LockIn display name. Some things are sent without a separate step: when you finish a quiz or group test someone sent you, your answers and score go back to them. When you finish a practice scenario a friend sent you, LockIn asks before it sends your recording to that friend. A live practice shares the scenario, whose turn it is, and the timer. When you open a scenario or recording a friend sent you, LockIn tells them it was opened. Anything sent to a group is shared with every member, including people who join later. People can save or copy what you send, and you cannot take back a message once it is sent.</li>
+  <li><strong>Where it's stored.</strong> Everything in a friendship or group is kept in the iCloud account of the person who created the invite or group. It is shared through Apple's iCloud sharing with everyone who has joined, and each member's device keeps its own copy. The developer cannot read these threads; only what someone puts in a report reaches the developer.</li>
+  <li><strong>Your name and photo.</strong> Members of a friendship or group see the display name you set in LockIn. If you add a profile photo, your friends see it too; groups do not. If you change or remove the photo, a friend's device may keep the old one. Apple's iCloud sharing may also show the name on your Apple ID, and the email address or phone number used for the invite, to people who share with you.</li>
+  <li><strong>Invites.</strong> You invite people by email address or phone number in Apple's sharing sheet, and only the people you name there can join, even if the link is forwarded. Send a friend invite to one person only: LockIn removes extra people once it knows which one is your friend, but if two join before then it cannot tell them apart. Older versions of LockIn made links anyone could open. An old group link is closed when the group creator's app next syncs, which can also remove people who joined through it; invite them again. An old friend link stays open, and LockIn removes extra people when the creator's app syncs; to close it, remove the friend and invite them again.</li>
+  <li><strong>Removing and leaving.</strong> Removing a friend, leaving a group, or being removed from a group stops anything new being shared. If you created the friendship or group, removing the friend or deleting the group also deletes its iCloud copy. If someone else created it, what you sent stays in their iCloud account. Either way, anything other people already received stays on their devices. Only a group's creator can remove a member. The other side's app can then show that the connection has ended, and keeps what it already had.</li>
+  <li><strong>Notifications.</strong> Apple sends your device a silent signal when something changes in a friendship or group, and LockIn may then show a notification on your device. Notifications can show names, but not the text of a message. They may arrive late or not at all.</li>
 </ul>
 
 <h2>Reporting And Blocking</h2>
 <ul>
   <li><strong>Reporting.</strong> You can report any message, person, or public pack from inside the app. Reports go to the developer for review as described above. The person you report is not told who reported them.</li>
-  <li><strong>Blocking.</strong> You can block anyone. Blocking is stored on your device: it hides everything they have sent you, stops new messages and invites from them, and disconnects you from a blocked friend. They are not told.</li>
+  <li><strong>Blocking.</strong> You can block a friend, a group member, or a public library publisher. Blocking a friend or group member hides the messages and items they have sent you, stops new ones and their invites, and disconnects you from a blocked friend. Blocking a publisher hides their public packs, and is separate. In a group you both stay in, they can still see what you send to the group. Your list of blocked people is kept on your device and, when iCloud sync is on, in your private iCloud, so it applies on your other devices once they are up to date. They are not told they were blocked, though their app may show that you are no longer connected.</li>
 </ul>
 
 <h2>Public Library</h2>
-<p>Publishing a pack to the public library is optional: nothing is published unless you choose the public library as where to share it. Anyone using LockIn can see a published pack and the name on it. You can unpublish your packs at any time, which removes them from the public library. Copies other people already saved stay in their own libraries.</p>
+<p>Publishing a pack to the public library is optional: nothing is published unless you choose the public library as where to share it. Anyone using LockIn can see a published pack and the name on it. You can unpublish your packs at any time, which removes them from the public library. Copies other people already saved stay in their own libraries. If a reviewer has removed one of your packs, it stays stored in the public database, hidden in the app, even if you unpublish it. To have it erased, contact the developer below.</p>
 
 <h2>Built-In AI Features</h2>
 <p>Built-in AI is optional. It is available only with an active paid LockIn Pro plan. Free trials, free offer codes, and complimentary access do not include it.</p>
-<p>Nothing is sent until you approve it, and you approve each document separately. When you do, the text of that document's pages is sent to LockIn's AI service. The service sends it to Anthropic, the company behind Claude, which writes the draft flashcards and questions. LockIn does not add your name or email to what it sends.</p>
+<p>None of your document text is sent until you approve it, and you see the document, or the list of documents, you are approving first. When you approve, the titles of those documents and the text of their pages are sent to LockIn's AI service. The service sends the page text and page numbers to Anthropic, the company behind Claude, which writes the draft flashcards and questions. LockIn does not add your name or email to what it sends.</p>
 <p>LockIn's AI service is run for the developer on Cloudflare. It stores:</p>
 <ul>
 <li>An account identifier from Sign in with Apple, and the plan and transaction details needed to confirm you have paid access.</li>
-<li>The document's title, how many pages you have used this month, and the finished flashcards and questions, so you can download them.</li>
-<li>Page text while it is waiting to be processed. It is removed as each page is finished. If a page fails, its text is kept so you can retry it.</li>
+<li>The document's title, how many pages you have used each month, and the finished flashcards and questions, so you can download them.</li>
+<li>A record of each job: when you approved it, its page numbers, its progress, and any errors.</li>
+<li>Page text while it is waiting to be processed. It is removed as each page is finished. Text is kept for pages that fail or are not reached, so they can be retried, and for nearly empty pages that are skipped. It stays until your AI data is deleted.</li>
 </ul>
-<p>This information is used only to provide the AI feature. It is not used for advertising or tracking, and it is not sold. Anthropic handles the text it receives under its own terms and privacy policy. To have your AI data deleted, contact the developer below. Review AI-generated material before saving or studying it.</p>
+<p>This information is used only to provide the AI feature. It is not used for advertising or tracking, and it is not sold. Anthropic handles the text it receives under its own terms and privacy policy. The developer can read what this service stores. It is not deleted automatically, and LockIn has no button that deletes it: to have your AI data deleted, contact the developer below. Review AI-generated material before saving or studying it.</p>
 
 <h2>Camera, Microphone And Recordings</h2>
 <ul>
   <li><strong>Scanning.</strong> The camera is used when you choose to scan a document or notes. Scanned pages are processed on your device, including text recognition, to produce a searchable PDF.</li>
-  <li><strong>Practice exams.</strong> LockIn uses the camera and microphone to record your practice exam responses so you can review them. The video is saved on the device that recorded it. It is not included in iCloud sync. If you choose to send an attempt to a friend or group, the video goes to them through Apple's iCloud sharing.</li>
-  <li><strong>Reading recordings.</strong> You can record yourself reading a document aloud. The microphone starts only after you tap record. Recordings are saved on your device and are not synced to iCloud or shared unless you export one yourself.</li>
-  <li><strong>Your control.</strong> You can delete recordings in the app. Complete backups you create can include your recordings, so store those files somewhere safe. The developer does not receive your recordings. LockIn does not record in the background.</li>
+  <li><strong>Practice exams.</strong> LockIn uses the camera and microphone to record your practice exam responses so you can review them. The video is saved on the device that recorded it. It is not included in iCloud sync. If you send an attempt to a friend or group, the video goes to them through Apple's iCloud sharing. When you finish a scenario a friend sent you, LockIn asks before it sends the recording to that friend.</li>
+  <li><strong>Reading recordings.</strong> You can record yourself reading a document aloud. The microphone starts only after you tap record. Recording continues if you lock the screen or switch apps, with a notice on the Lock Screen, until you pause, stop or save it, or leave the document. Recordings are saved on your device. They leave it only if you export one yourself, include them in a backup you share, or turn on Sync Voice Recordings, which is off to begin with and copies them to your private iCloud so your other devices have them. The developer cannot read them there. Transcripts and Enhance Recording are made on your device. A recording you delete stays in Recently Deleted for up to 30 days.</li>
+  <li><strong>Your control.</strong> You can delete recordings in the app. Complete backups you create can include your recordings, so store those files somewhere safe. The developer does not receive your recordings. LockIn never starts recording by itself. In versions before 6.8, reading recordings do not sync and stop when you leave the app.</li>
 </ul>
 
 <h2>Read-Aloud Voices</h2>
 <p>Read-aloud uses voices that run on your device. The first time you use them, LockIn downloads the voice files from Hugging Face, a public file-hosting service, which can see your IP address as with any download. The text being read is not sent to it.</p>
 
 <h2>Sharing And Exports</h2>
-<p>You can export backups, study packs, tests, or PDFs through Apple share tools such as Messages, Mail, AirDrop, or Files. LockIn does not attach or share your PDFs unless you choose to share one with a group. Do not share source documents unless you own the rights or have permission to share them.</p>
+<p>You can export backups, study packs, tests, or PDFs through Apple share tools such as Messages, Mail, AirDrop, or Files. An exported study pack carries your display name and study handle, if you entered them. LockIn sends a PDF of yours to another person only when you export it yourself, or send it, or send or finish a practice scenario that includes it, with a friend or group. Do not share source documents unless you own the rights or have permission to share them.</p>
+<p><strong>Quizzes in Messages.</strong> If you send a quiz from LockIn inside Apple's Messages, the message carries the questions, their answers, the names of the documents they came from, your display name, and, if you pick a LockIn group, an internal ID for it. An answer sends back the person's name, choices, and score. These go through Apple's Messages to the people in that conversation, not to the developer.</p>
 
 <h2>Tracking And Advertising</h2>
 <p>LockIn does not use third-party advertising, does not track you across apps or websites, and does not include analytics or crash-reporting services.</p>
@@ -103,8 +106,8 @@
 <h2>Data Deletion</h2>
 <ul>
   <li><strong>In the app.</strong> You can delete documents, categories, study material, notes, and other content wherever deletion tools are available.</li>
-  <li><strong>Delete from This Device.</strong> Delete from This Device, at the bottom of Profile, removes LockIn's data from this device and turns off iCloud sync on it. Your iCloud copy and your other devices are not affected.</li>
-  <li><strong>Deleting the app.</strong> Deleting the app also removes its data from the device. To remove LockIn's private data from iCloud, manage storage for LockIn under your Apple ID's iCloud settings.</li>
+  <li><strong>Delete from This Device.</strong> Delete from This Device, at the bottom of Profile, removes LockIn's data from this device and turns off iCloud sync on it. Your iCloud copy and your other devices are not affected. It does not remove friends, leave groups, unpublish public packs, or delete AI data. It does clear your list of blocked people on this device.</li>
+  <li><strong>Deleting the app.</strong> Deleting the app also removes its data from the device. To remove LockIn's private data from iCloud, manage storage for LockIn under your Apple ID's iCloud settings. That can also remove friendships and groups you created, for everyone in them. It does not remove public packs or AI data.</li>
   <li><strong>Public library.</strong> Unpublish a pack from the My Shared tab to remove it from the public library.</li>
   <li><strong>Friends and groups.</strong> Remove a friend, leave a group, or (as a group's creator) delete the group. What others already received stays on their devices.</li>
   <li><strong>Reports and sharing restrictions</strong> are kept for as long as they are needed to review reports and enforce the sharing rules. To ask about data connected to your account, contact the developer below.</li>
